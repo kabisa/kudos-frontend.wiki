@@ -24,3 +24,4 @@ This is the UI framework used throughout the application. It provides a solid ba
 
 ## Structure
 
+The cordova application is in the root of the project. The react application is in the kudos-o-matic folder.
